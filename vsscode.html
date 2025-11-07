@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>stanley Card</title>
+<style>
+  body {
+    background: linear-gradient(to right, #ffb6c1, #ff66b2);
+    font-family: "Poppins", sans-serif;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .profile-card {
+    background: white;
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    text-align: center;
+  }
+
+  .profile-top {
+    background: #4db6ac;
+    height: 100px;
+    position: relative;
+    background-image: url(image.png);
+
+  }
+
+  .avatar {
+    width: 80px;
+    height: 80px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #ddd;
+  }
+
+  .avatar img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .profile-content {
+    margin-top: 50px;
+    padding: 29px;
+  }
+
+  .name {
+    font-weight: 600;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+  }
+
+  .username {
+    color: gray;
+    font-size: 0.9em;
+  }
+
+  .stats{
+    display: flex;
+    justify-content: space-between;
+    margin: 15px;
+  }
+
+  .stats div {
+    text-align: center;
+  }
+
+  .stats span {
+    display: block;
+    font-weight: bold;
+    font-size: 15px;
+  }
+
+  .follow-btn {
+    background: #ffca28;
+    border: none;
+    color: #0a0a0a;
+    padding: 10px 100px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  .bio {
+    margin-top: 15px;
+    color: #555;
+    font-size: 0.85em;
+    line-height: 1.3em;
+  }
+  .subtext{
+display: flex;
+    flex-direction: column;
+    position: absolute;
+    padding: 10px;
+    gap:3px;
+    margin-left:250px;
+ }
+  
+   
+  
+  
+</style>
+</head>
+<body>
+  <div class="profile-card">
+    <div class="profile-top">
+      <div class="avatar">
+        <img src="face.jpg" alt="Avatar">
+      </div>
+    </div>
+     <div class="subtext">
+        <div style="background-color: black; height: 3px; width: 3px; border-radius: 50px; margin: 0; padding: 0;"></div>
+             <div style="background-color: black; height: 3px; width: 3px; border-radius: 50px; margin: 0; padding: 0;"></div>
+                     <div style="background-color: black; height: 3px; width: 3px; border-radius: 50px; margin: 0; padding: 0;"></div>
+      </div>
+    <div class="profile-content">
+      <div class="name">Morgan Sweeney</div>
+      <div class="username">ant collector</div>
+
+      <div class="stats">
+        <div><span>12</span> Following</div>
+        <div><span>10,000</span> Followers</div>
+      </div>
+
+      <button class="follow-btn">Follow</button>
+
+
+      <p class="bio">
+        Morgan has collected data since they were 12 years old and now has crazy detail maps and notes in their panels.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

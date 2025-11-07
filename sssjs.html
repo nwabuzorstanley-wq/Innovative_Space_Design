@@ -1,0 +1,106 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loopstudios</title>
+   <style>
+    body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.hero {
+  background: url() center/cover no-repeat;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 1rem;
+}
+
+.intro {
+  padding: 2rem;
+  background-color: white;
+  text-align: center;
+}
+
+.intro h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.intro p {
+  font-size: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.creations {
+  padding: 2rem;
+  background-color: #eaeaea;
+}
+
+.creations h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background-color: white;
+  padding: 1rem;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+   </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>IMMERSIVE EXPERIENCES THAT DELIVER</h1>
+  </header>
+
+  <section class="intro">
+    <div class="intro-content">
+      <h2>THE LEADER IN INTERACTIVE VR</h2>
+      <p>We create cutting-edge virtual reality experiences that push the boundaries of imagination.</p>
+    </div>
+  </section>
+  <section class="creations">
+    <h2>OUR CREATIONS</h2>
+    <div class="grid">
+      <div class="card">DEEP EARTH</div>
+      <div class="card">NIGHT ARCADE</div>
+      <div class="card">SOCCER TEAM VR</div>
+      <div class="card">THE GRID</div>
+      <div class="card">FROM UP ABOVE VR</div>
+      <div class="card">POCKET BOREALIS</div>
+      <div class="card">THE CURIOSITY</div>
+      <div class="card">MAKE IT FISHEYE</div>
+    </div>
+  </section>
+</body>
+</html>
+

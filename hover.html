@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card Example</title>
+  <style>
+  
+  
+
+    .card {
+      position: relative;
+      margin: auto;
+      width: 300px;
+      height: 500px;
+      text-align: center;
+      perspective:1000px ;
+    }
+  .flip{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    position: relative;
+    width: 130%;
+    height: 150%;
+    backface-visibility: hidden;
+    transition: 0.5s;
+  }
+.front{
+  background-color: #f17b57;
+  transform: rotateY(0deg);
+  border-radius: 15px;
+
+}
+.back{
+  background-color: #f17b57;
+  transform: rotateY(180deg);
+  border-radius: 15px;
+  position: absolute;
+  top:0%
+}
+.card:hover .front{
+transform: rotateY(180deg);
+
+}
+.card:hover .back{
+  transform: rotateY(0deg);
+}
+
+</style>
+</head>
+<body>
+  <section class="card">
+    <div class="flip front"> 
+      <p style="font-weight: bold; font-size: 100px; ">flip me</p>
+      </div>
+      <div class="flip back">
+        <p style="font-weight: bold; font-size: 100px
+        \; ">back side</p>
+      </div>
+</body>
+</html>                                                                                              5

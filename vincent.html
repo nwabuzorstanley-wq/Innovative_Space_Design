@@ -1,0 +1,102 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather Card</title>
+  <style>
+    body {
+      background: #e0e0e0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background: linear-gradient(to top, #fac396, #eb622c);
+      border-radius: 20px;
+      width: 300px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      overflow: hidden;
+    }
+
+    .top-section {
+      padding: 20px;
+      color: white;
+      text-align: center;
+    }
+
+    .top-section .weather-icon {
+      font-size: 30px;
+    }
+
+    .top-section .location {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .top-section .date {
+      margin: 5px 0;
+    }
+
+    .top-section .temp {
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    .image-section {
+      background: url('https://i.imgur.com/4AiXzf8.png') no-repeat center;
+      background-size: cover;
+      height: 150px;
+    }
+
+    .bottom-section {
+      background: white;
+      padding: 15px 20px;
+    }
+
+    .forecast {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .forecast:last-child {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body>
+     <div  class="card">
+       <div class="top-section">
+      <div class="weather-icon>clode</div>
+      <div class"location">h</div>
+      <div class="date">MONDAY, 4TH MAY</div>
+      <div class="temp">24°C</div>
+    </div>
+
+    <div class="image-section">
+      <!-- Background image or gradient like in your image -->
+    </div>
+
+    <div class="bottom-section">
+      <div class="forecast">
+        <div>Tuesday, 5th May</div>
+        <div>24°C</div>
+      </div>
+      <div class="forecast">
+        <div>Wednesday, 6th May</div>
+        <div>26°C</div>
+      </div>
+      <div class="forecast">
+        <div>Thursday, 7th May</div>
+        <div>22°C</div>
+      </div>
+    </div>
+  </div>
+</body>
+

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Shop</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+      color: #333;
+    }
+
+   
+    header {
+      position: absolute;
+      top: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      color: white;
+      z-index: 10;
+    }
+    header .logo {
+      font-weight: bold;
+      font-size: 20px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+    }
+    .phone {
+      font-size: 14px;
+    }
+
+    
+    .hero {
+      background: url(coffe\ img.jpeg) no-repeat center center/cover;
+      height: 100VH;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      color: white;
+      
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+    .hero-content h3 {
+      font-weight: 400;
+      margin-bottom: 10px;
+    }
+    .hero-content h1 {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .hero-content button {
+      background: #f47b30;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    
+    .brands {
+      background: #fff;
+      padding: 20px;
+      text-align: center;
+    
+    }
+    .brands h4 {
+      margin-bottom: 20px;
+      color: #d38b5d;
+      font-weight: bold;
+    }
+    .brands img {
+      margin: 0 15px;
+      height: 50px;
+      opacity: 0.6;
+    }
+
+   
+    .menu {
+      background: #222;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .menu h4 {
+      color: #f47b30;
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+    .menu p {
+      margin-bottom: 30px;
+      font-size: 14px;
+    }
+
+    .menu-content {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .menu-item {
+      background: #fff;
+      color: #333;
+      border-radius: 10px;
+      padding: 15px;
+      width: 260px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .menu-item img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+    .menu-item .details {
+      text-align: left;
+    }
+    .menu-item .details h5 {
+      margin-bottom: 5px;
+      font-size: 15px;
+    }
+    .menu-item .details p {
+      font-size: 12px;
+      color: gray;
+    }
+    .menu-item .price {
+      text-align: right;
+    }
+    .menu-item .price span {
+      display: block;
+    }
+    .menu-item .price .old {
+      text-decoration: line-through;
+      font-size: 12px;
+      color: gray;
+    }
+    .menu-item .price .new {
+      font-weight: bold;
+      color: #f47b30;
+    }
+
+   
+    .categories {
+     margin: 5px 0;
+      font-size: 14px;
+      display: flex;
+      justify-content: space-between;
+     
+    }
+    .categories h5 {
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+    .categories p {
+      font-size: 14px;
+      margin: 6px 0;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 15px 20px;
+      }
+      nav {
+        display: none;
+      }
+      .menu-content {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+   
+  </style>
+</head>
+<body>
+
+  
+  <header>
+    <div class="logo"> Coffee.</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Menu</a>
+      <a href="#">Review</a>
+    </nav>
+    <div class="phone">9022-909-220</div>
+  </header>
+
+ 
+  <section class="hero">
+    <div class="hero-content">
+      <h3 style="font-size: 50px;">We really like what we do.</h3>
+      <h1 style="font-size: 100px;">Coffee Beans with a <br> Perfect Aroma</h1>
+      <button style="width: 250px; padding: 30px; border-radius: 30px;">Explore</button>
+    </div>
+  </section>
+
+  
+  <section class="brands">
+    <h4 style="font-size: 40px;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Our Trusted Brands</h4>
+  <div class="urimg"></div>
+     <img src="1.png" alt="brand1" style="width: 200px;height: 100px;">
+      <img src="2.png" alt="brand2" style="width: 200px;height: 100px">
+      <img src="3.png" alt="brand3" style="width: 200px;height: 100px">
+      <img src="4.jpg" alt="brand4" style="width: 200px;height: 100px">
+      <img src="5.png" alt="brand5" style="width: 200px;height: 100px">
+    </div>
+  </section>
+
+
+  <section class="menu">
+    <h4>OUR MENU</h4>
+    <p>Our place designed by pro architecture with psychologist to build best place suit you.</p>
+
+    <div class="menu-content">
+     
+      <div class="menu-item">
+        <div class="details">
+          <h5>Americano Coffee</h5>
+          <p>It is a long established fact that.</p>
+        </div>
+        <div class="price">
+          <span class="new">$18.99</span>
+          <span class="old">$25.99</span>
+        </div>
+      </div>
+
+    
+      <div class="menu-item">
+        <div class="details">
+          <h5>Brazilian Coffee</h5>
+          <p>It is a long established fact that.</p>
+        </div>
+        <div class="price">
+          <span class="new">$18.99</span>
+          <span class="old">$20.99</span>
+        </div>
+      </div>
+
+     
+      <div class="time-box">
+        <h4>Categories Time</h4>
+        <div><span>Sunday</span><span>7.00am - 6.00pm</span></div>
+        <div><span>Monday</span><span>7.00am - 6.00pm</span></div>
+        <div><span>Tuesday</span><span>7.00am - 6.00pm</span></div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        .top{
+            background: linear-gradient(to bottom left, #2e748a, #8a2e76);
+              font-family: "Poppins", sans-serif;
+               justify-content: center;
+               align-items: center;
+              height: 100vh;
+              width: 100vw;
+      font-weight: bold;
+      color: white;
+      background-color: #007acc;
+      border-radius: 4px;
+      overflow: hidden;
+      
+      
+      
+        }
+        .logo{
+            display: flex;
+            justify-content: space-around;
+            text-align: right;
+            
+    
+        }
+        .ffcoin{
+            font-size: 50px;
+            
+            margin: 0%;
+        }
+        .content{
+            display: flex;
+         
+        }
+        form{
+            height: 100%;
+            width: 100%;
+        }
+        label{
+            border: 1px solid white;
+            border-radius: 8px;
+            width: 100px;
+            height: 30px;
+            color: white;
+            font-size: 10px;
+            padding: 20px 30px;
+            margin: 0px;
+            align-items: center;
+            justify-content: space-around;
+            margin-left: 50px;
+            
+        
+
+        }
+        input{
+            display: none;
+
+        }
+        input:checked+label{
+            background-color: #007acc;
+            border-color: #007acc;
+        }
+
+        
+    </style>
+    
+</head>
+<body>
+    <form>
+    <div>
+        <div class="top">
+            <div class="logo">
+                <h3 class="ffcoin">CodingNepal</h3>
+              <p style="justify-content: center;text-align: center;">home</p>
+              <p style="justify-content: center;text-align: center;">services</p>
+              <p style="justify-content: center;text-align: center;">Portfolio</p>
+              <p style="justify-content: center;text-align: center;">contact us</p>
+              <p >sigh in</p>
+              <button class="button" style="border: 1px solid white;background: #2e748a; margin: 15px; width: 100px; padding: 20px; border-radius: 5px;"> sigh up</button>
+            </div>
+        <div class="content">
+            <div class="part">
+            <p style="font-size: 50px;margin: 50px;">mobile App development</p>
+            <p style="font-size: small;margin: 50px;">join up into the exciting wolrd of programming and turn your idea <br>into reality unlock the world of endless possibilities-learn to <br>
+            code and shape the digital future with us</p>
+            <input type="radio" id="label1" class="label1" name="mimi" checked>
+            <label for="label1">join now</label>
+            <input type="radio" id="label2" class="label2" name="mimi" >
+            <label for="label2">learn more</label>
+            </div>
+        <div class="image"> 
+            <img src="IMG_6107[1].PNG" alt="image" width="500" height="auto">
+        </div>
+        </form>
+</body>
+</html>

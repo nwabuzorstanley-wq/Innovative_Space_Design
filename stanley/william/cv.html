@@ -1,0 +1,129 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+body{
+display: flex;
+align-items: center;
+align-content: center;
+justify-content: center;
+min-height: 100vh;
+flex-direction: column;
+}
+form{
+display: flex;
+justify-content: center;
+align-items: center;
+margin: 20px 0;
+gap: 10px;
+}
+input{
+display: none;
+transition: all 2s;
+}
+input+label{
+    display: block;
+    height: 320px;
+    width: 80px;
+    background-size: cover;
+    border-radius: 50px;
+    padding: 20px;
+    display: flex;
+    align-items: flex-end;
+    transition: 200ms ease;
+}
+input+label.title_descr{
+    display: none;
+}
+input:checked+label{
+    display: block;
+    height: 320px;
+    width: 470px;
+    background-size: cover;
+    border-radius: 50px;
+    padding: 20px;
+    display: flex;
+    align-items: flex-end;
+    transition: all 200ms ease;
+}
+input:checked+label.title_descr{
+    display: block;
+}
+.label1{
+    background-image: url(dc55a7baa9cbd457221ae6d12d9b1b51.jpg);
+}
+.label2{
+    background-image: url(vietnamese-phoenix-patterns-with-fiery-elements_287270-88033.jpg);
+}.label3{
+    background-image: url(OIP.webp);
+}.label4{
+    background-image:url(vietnamese-phoenix-patterns-with-fiery-elements_287270-88033.jpg);
+}
+  .innercontainer{
+    display: flex;
+}
+.numbering{
+    font-weight: 100;
+    color:rgb(161, 159, 159);
+    font-size: 15px;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+    border-radius: 50px;
+}
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANIMATED CARDS</title> 
+    <link rel="stylesheet" href="#index.css">
+</head>
+<body>
+    <h2>ANIMATED CARDS</h2>
+<form>
+    <input name="card" id="card1" type="radio"checked>
+    <label class="label1"for="card1">
+        <div class="inner container">
+            <h3 class="numbering">1</h3>
+            <div class="tittle_descr">
+                <p class="title"></p>
+                <p class="descr"></p>
+              </div>
+           </div>
+       </label>
+    <input name="card" id="card2" type="radio">
+    <label class="label2"for="card2">
+        <div class="inner container">
+            <h3 class="numbering">2</h3>
+            <div> 
+                <p class="title"></p>
+                <p class="descr"></p>
+               </div>
+           </div>
+       </label>
+    <input name="card" id="card3" type="radio">
+    <label class="label3"for="card3">
+        <div class="inner container">
+            <h3 class="numbering">3</h3>
+            <div class="tittle_descr">
+                <p class="title"></p>
+                <p class="descr"></p>
+              </div>
+           </div>
+       </label>
+    <input name="card" id="card4" type="radio">
+    <label class="label4"for="card4">
+        <div class="inner container">
+            <h3 class="numbering">4</h3>
+            <div class="tittle_descr">
+                <p class="title"></p>
+                <p class="descr"></p>
+               </div>
+           </div>
+      </label>
+</form>
+</body>
+</html>
+                            

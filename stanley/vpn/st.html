@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+          .main{
+            width:300px;
+             position: relative;
+            overflow: hidden;
+            height: 500px;
+            display: flex;
+            flex-direction:column;
+            justify-content: center;
+            align-items: center;
+            border: 5px solid black;
+            border-radius: 25px;
+        }
+        .top{
+            width: 300px;
+            height: 500px;
+            border: solid 2px;
+            align-items: center;
+            text-align: center;
+            align-content: center;
+            border-radius: 25px;
+            background-color: azure;
+            
+            position: relative;
+        }
+        .bottom{
+        width: 300px;
+        height: 500px;
+        align-items: center;
+        text-align: center;
+        color: white;
+        background: linear-gradient(to left, hotpink, blue);
+        position: absolute;
+        bottom:90%;
+        transition: 1s;
+        padding: 40px 20px 20px 2px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        }
+        .main:hover .bottom{
+            bottom:0%
+        }
+</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> 
+   
+</head>
+<body>
+    <div class="main">
+        <div class="top">
+            <h2>stanley</h2>
+        </div>
+        <div class="bottom">
+            <h3>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quam earum debitis quos perferendis mollitia error corporis itaque,
+                 sequi aspernatur consectetur aliquid sunt, reiciendis esse excepturi suscipit architecto autem ducimus illo?</h3>
+        </div> 
+    </div>           
+</body>
+</html>
+ 

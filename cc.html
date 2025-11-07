@@ -1,0 +1,92 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VR Experiences</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 2rem;
+      background-color: #f0f0f0;
+}
+
+    h1 {
+      text-align: center;
+      margin-bottom: 2rem;
+}
+
+.grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+}
+
+.panel {
+      background-color: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 1rem;
+      transition: transform 0.2s ease;
+}
+
+.panel:hover {
+      transform: scale(1.03);
+}
+
+.panel img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 4px;
+}
+
+.panel h2 {
+      margin-top: 1rem;
+      font-size: 1.1rem;
+}
+  </style>
+</head>
+<body>
+  <h1>VR Experiences</h1>
+  <section class="grid">
+    <div class="panel">
+      <img src="deep-earth.jpg" alt="Deep Earth" />
+      <h2>DEEP EARTH</h2>
+    </div>
+    <div class="panel">
+      <img src="night-arcade.jpg" alt="Night Arcade" />
+      <h2>NIGHT ARCADE</h2>
+    </div>
+    <div class="panel">
+      <img src="soccer-team.jpg" alt="Soccer Team VR" />
+      <h2>SOCCER TEAM VR</h2>
+    </div>
+    <div class="panel">
+      <img src="the-grid.jpg" alt="The Grid" />
+      <h2>THE GRID</h2>
+    </div>
+    <div class="panel">
+      <img src="from-up-above.jpg" alt="From Up Above VR" />
+      <h2>FROM UP ABOVE VR</h2>
+    </div>
+    <div class="panel">
+      <img src="pocket-borealis.jpg" alt="Pocket Borealis" />
+      <h2>POCKET BOREALIS</h2>
+    </div>
+    <div class="panel">
+      <img src="the-curiosity.jpg" alt="The Curiosity" />
+      <h2>THE CURIOSITY</h2>
+    </div>
+    <div class="panel">
+      <img src="make-it-fisheye.jpg" alt="Make It Fisheye" />
+      <h2>MAKE IT FISHEYE</h2>
+    </div>
+  </section>
+</body>
+</html>
+

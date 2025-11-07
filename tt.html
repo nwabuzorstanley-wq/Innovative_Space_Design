@@ -1,0 +1,143 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deposit Funds</title>
+  <fieldset style="background-color: #121612;">
+  <style>
+    body {
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      background-color: #f7f7f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      Border-top: 7px solid green;
+      background-color: #201841;
+       padding: 50px;
+      border-radius: 30px;
+      width: 400px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+     color: #fff;
+
+    }
+
+    .container h2 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .subtext {
+      text-align: center;
+      color: #b8b6b6;
+      margin-bottom: 20px;
+    }
+
+    .amount-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .amount-buttons button {
+      background-color: #1a1a1a;
+      color: rgb(250, 248, 248);
+      border: none;
+      padding: 10px 15px;
+      margin: 5px;
+      flex: 1 1 30%;
+      cursor: pointer;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .amount-buttons button:hover {
+      background-color: #3d3d3d;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 10px;
+      border: none;
+      border-radius: 5px;
+      background-color: #1a1a1a;
+      color: rgb(247, 243, 243);
+    }
+
+    .card-info {
+      display: flex;
+      gap: 3px;
+    }
+
+    .card-info input {
+      flex: 1;
+    }
+.numbering{
+    font-weight: 100;
+    color:rgb(255, 254, 254);
+    font-size: 10px;
+    height: 30px;
+    width: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 2px;
+    background-color: black;
+    gap: 10px;
+    text-align: center;
+}
+    .deposit-btn {
+      width: 100%;
+      padding: 15px;
+      background-color: #2ba533;
+      color: rgb(253, 250, 250);
+      font-weight: bold;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .deposit-btn:hover {
+      background-color: #27ae60;
+    }
+    
+  </style>
+</head>
+<body>
+<div class="top"></div>
+<div class="container">
+  <h2>DEPOSIT FUNDS</h2>
+  <p class="subtext">$0 won in the last 24 hours</p>
+<div class="main">
+<div class="top">
+    <div style="display: flex; padding: 10px; gap: 10px; text-align: center;">
+    <h2 class="numbering" >$5</h2>
+      <h2 class="numbering">$10</h2>
+        <h2 class="numbering">$20</h2>
+        <h2 class="numbering">$40</h2>
+        <h2 class="numbering">$100</h2>
+        <h2 class="numbering">$250</h2>
+        <h2 class="numbering">$1000</h2>
+    </div>
+
+  <input type="text" placeholder="Credit card number" style="width: 375px; height: 10px;">
+  <div class="card-info">
+    <input type="text" placeholder="Name on card">
+    <input type="text" placeholder="MM/YY">
+    <input type="text" placeholder="CVC">
+  </div>
+
+  <button class="deposit-btn">Deposit Funds</button>
+</div>
+</fieldset>
+</body>
+</html>
